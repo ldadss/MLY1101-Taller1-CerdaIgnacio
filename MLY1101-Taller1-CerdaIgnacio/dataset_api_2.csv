@@ -1,0 +1,266 @@
+﻿country_id,country_name,iso3_code,indicator,year,gdp_per_capita_usd
+ZH,Africa Eastern and Southern,AFE,GDP per capita (current US$),2023,1571.13270407815
+ZI,Africa Western and Central,AFW,GDP per capita (current US$),2023,1846.24681069313
+1A,Arab World,ARB,GDP per capita (current US$),2023,7504.35637695627
+S3,Caribbean small states,CSS,GDP per capita (current US$),2023,17609.6827071212
+B8,Central Europe and the Baltics,CEB,GDP per capita (current US$),2023,22693.9504470566
+V2,Early-demographic dividend,EAR,GDP per capita (current US$),2023,4212.16924807645
+Z4,East Asia & Pacific,EAS,GDP per capita (current US$),2023,13251.5119797804
+4E,East Asia & Pacific (excluding high income),EAP,GDP per capita (current US$),2023,10126.4304121407
+T4,East Asia & Pacific (IDA & IBRD countries),TEA,GDP per capita (current US$),2023,10240.3474676862
+XC,Euro area,EMU,GDP per capita (current US$),2023,44797.6445281418
+Z7,Europe & Central Asia,ECS,GDP per capita (current US$),2023,30015.7640895399
+7E,Europe & Central Asia (excluding high income),ECA,GDP per capita (current US$),2023,8609.12296290637
+T7,Europe & Central Asia (IDA & IBRD countries),TEC,GDP per capita (current US$),2023,12070.5942969794
+EU,European Union,EUU,GDP per capita (current US$),2023,41566.8992410802
+XE,Heavily indebted poor countries (HIPC),HPC,GDP per capita (current US$),2023,1157.85200500349
+XD,High income,,GDP per capita (current US$),2023,49141.5400740302
+XF,IBRD only,IBD,GDP per capita (current US$),2023,7892.13359236419
+ZT,IDA & IBRD total,IBT,GDP per capita (current US$),2023,6126.38809068241
+XH,IDA blend,IDB,GDP per capita (current US$),2023,1922.68195677238
+XI,IDA only,IDX,GDP per capita (current US$),2023,1330.08005697828
+XG,IDA total,IDA,GDP per capita (current US$),2023,1536.73358897841
+V3,Late-demographic dividend,LTE,GDP per capita (current US$),2023,12427.24971376
+ZJ,Latin America & Caribbean,LCN,GDP per capita (current US$),2023,10507.6138782353
+XJ,Latin America & Caribbean (excluding high income),LAC,GDP per capita (current US$),2023,9891.4632795533
+T2,Latin America & the Caribbean (IDA & IBRD countries),TLA,GDP per capita (current US$),2023,10259.5487208892
+XL,Least developed countries: UN classification,LDC,GDP per capita (current US$),2023,1258.15690309732
+XO,Low & middle income,LMY,GDP per capita (current US$),2023,5733.51584469729
+XM,Low income,,GDP per capita (current US$),2023,765.64916597333
+XN,Lower middle income,,GDP per capita (current US$),2023,2319.95481547486
+ZQ,"Middle East, North Africa, Afghanistan & Pakistan",MEA,GDP per capita (current US$),2023,6144.70308054742
+XQ,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,GDP per capita (current US$),2023,2872.39008505083
+T3,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,GDP per capita (current US$),2023,2867.14499885351
+XP,Middle income,MIC,GDP per capita (current US$),2023,6342.84660727863
+XU,North America,NAC,GDP per capita (current US$),2023,79647.6390981082
+XY,Not classified,,GDP per capita (current US$),2023,
+OE,OECD members,OED,GDP per capita (current US$),2023,47135.6137232065
+S4,Other small states,OSS,GDP per capita (current US$),2023,15346.6488924949
+S2,Pacific island small states,PSS,GDP per capita (current US$),2023,4199.64948077192
+V4,Post-demographic dividend,PST,GDP per capita (current US$),2023,54507.2154710128
+V1,Pre-demographic dividend,PRE,GDP per capita (current US$),2023,1559.36615928619
+S1,Small states,SST,GDP per capita (current US$),2023,14360.785757405
+8S,South Asia,SAS,GDP per capita (current US$),2023,2449.857142451
+T5,South Asia (IDA & IBRD),TSA,GDP per capita (current US$),2023,2449.857142451
+ZG,Sub-Saharan Africa,SSF,GDP per capita (current US$),2023,1682.2261488119
+ZF,Sub-Saharan Africa (excluding high income),SSA,GDP per capita (current US$),2023,1680.66097936273
+T6,Sub-Saharan Africa (IDA & IBRD countries),TSS,GDP per capita (current US$),2023,1682.2261488119
+XT,Upper middle income,,GDP per capita (current US$),2023,10118.6217728148
+1W,World,WLD,GDP per capita (current US$),2023,13313.8575826001
+AF,Afghanistan,AFG,GDP per capita (current US$),2023,413.757894705303
+AL,Albania,ALB,GDP per capita (current US$),2023,9740.7023414631
+DZ,Algeria,DZA,GDP per capita (current US$),2023,5370.477235078
+AS,American Samoa,ASM,GDP per capita (current US$),2023,
+AD,Andorra,AND,GDP per capita (current US$),2023,46812.448450114
+AO,Angola,AGO,GDP per capita (current US$),2023,2885.51349130806
+AG,Antigua and Barbuda,ATG,GDP per capita (current US$),2023,22012.2625947994
+AR,Argentina,ARG,GDP per capita (current US$),2023,14261.8465667948
+AM,Armenia,ARM,GDP per capita (current US$),2023,8159.08720967996
+AW,Aruba,ABW,GDP per capita (current US$),2023,34897.6183932009
+AU,Australia,AUS,GDP per capita (current US$),2023,65058.3773146674
+AT,Austria,AUT,GDP per capita (current US$),2023,56579.504175468
+AZ,Azerbaijan,AZE,GDP per capita (current US$),2023,7133.02838048328
+BS,"Bahamas, The",BHS,GDP per capita (current US$),2023,38231.774484278
+BH,Bahrain,BHR,GDP per capita (current US$),2023,29290.1284215098
+BD,Bangladesh,BGD,GDP per capita (current US$),2023,2551.01773827307
+BB,Barbados,BRB,GDP per capita (current US$),2023,25583.8722302505
+BY,Belarus,BLR,GDP per capita (current US$),2023,7896.75388295584
+BE,Belgium,BEL,GDP per capita (current US$),2023,55244.68145811
+BZ,Belize,BLZ,GDP per capita (current US$),2023,7424.75821321022
+BJ,Benin,BEN,GDP per capita (current US$),2023,1394.17784721831
+BM,Bermuda,BMU,GDP per capita (current US$),2023,132961.760796315
+BT,Bhutan,BTN,GDP per capita (current US$),2023,3831.32535564326
+BO,Bolivia,BOL,GDP per capita (current US$),2023,4274.70820547613
+BA,Bosnia and Herzegovina,BIH,GDP per capita (current US$),2023,8663.02326458629
+BW,Botswana,BWA,GDP per capita (current US$),2023,7827.30027960734
+BR,Brazil,BRA,GDP per capita (current US$),2023,10377.5892792557
+VG,British Virgin Islands,VGB,GDP per capita (current US$),2023,
+BN,Brunei Darussalam,BRN,GDP per capita (current US$),2023,32890.5491812019
+BG,Bulgaria,BGR,GDP per capita (current US$),2023,15854.0192893772
+BF,Burkina Faso,BFA,GDP per capita (current US$),2023,873.198061670247
+BI,Burundi,BDI,GDP per capita (current US$),2023,249.795164039029
+CV,Cabo Verde,CPV,GDP per capita (current US$),2023,4794.90119772843
+KH,Cambodia,KHM,GDP per capita (current US$),2023,2429.74853452838
+CM,Cameroon,CMR,GDP per capita (current US$),2023,1720.47510154506
+CA,Canada,CAN,GDP per capita (current US$),2023,54847.5370112652
+KY,Cayman Islands,CYM,GDP per capita (current US$),2023,100065.233841107
+CF,Central African Republic,CAF,GDP per capita (current US$),2023,495.978897288721
+TD,Chad,TCD,GDP per capita (current US$),2023,949.991054236266
+JG,Channel Islands,CHI,GDP per capita (current US$),2023,74585.5224096294
+CL,Chile,CHL,GDP per capita (current US$),2023,17081.5180740049
+CN,China,CHN,GDP per capita (current US$),2023,12951.1782397043
+CO,Colombia,COL,GDP per capita (current US$),2023,7012.49169137756
+KM,Comoros,COM,GDP per capita (current US$),2023,1723.89474946474
+CD,"Congo, Dem. Rep.",COD,GDP per capita (current US$),2023,660.21205238997
+CG,"Congo, Rep.",COG,GDP per capita (current US$),2023,2477.97845544866
+CR,Costa Rica,CRI,GDP per capita (current US$),2023,17140.771430122
+CI,Cote d'Ivoire,CIV,GDP per capita (current US$),2023,2591.9659048119
+HR,Croatia,HRV,GDP per capita (current US$),2023,22183.4982258492
+CU,Cuba,CUB,GDP per capita (current US$),2023,
+CW,Curacao,CUW,GDP per capita (current US$),2023,21217.8109173312
+CY,Cyprus,CYP,GDP per capita (current US$),2023,36623.70703125
+CZ,Czechia,CZE,GDP per capita (current US$),2023,31761.5944102491
+DK,Denmark,DNK,GDP per capita (current US$),2023,68043.5466971243
+DJ,Djibouti,DJI,GDP per capita (current US$),2023,3381.29779710722
+DM,Dominica,DMA,GDP per capita (current US$),2023,9912.96212766668
+DO,Dominican Republic,DOM,GDP per capita (current US$),2023,10630.431743829
+EC,Ecuador,ECU,GDP per capita (current US$),2023,6718.1447938811
+EG,"Egypt, Arab Rep.",EGY,GDP per capita (current US$),2023,3456.78965212363
+SV,El Salvador,SLV,GDP per capita (current US$),2023,5319.7195268688
+GQ,Equatorial Guinea,GNQ,GDP per capita (current US$),2023,6788.35271638376
+ER,Eritrea,ERI,GDP per capita (current US$),2023,
+EE,Estonia,EST,GDP per capita (current US$),2023,30264.0064885057
+SZ,Eswatini,SWZ,GDP per capita (current US$),2023,3755.52111232464
+ET,Ethiopia,ETH,GDP per capita (current US$),2023,1055.81091593061
+FO,Faroe Islands,FRO,GDP per capita (current US$),2023,72486.6910957957
+FJ,Fiji,FJI,GDP per capita (current US$),2023,5926.20586394763
+FI,Finland,FIN,GDP per capita (current US$),2023,52864.6931581216
+FR,France,FRA,GDP per capita (current US$),2023,44700.1384177544
+PF,French Polynesia,PYF,GDP per capita (current US$),2023,21832.2831795569
+GA,Gabon,GAB,GDP per capita (current US$),2023,7802.82433276138
+GM,"Gambia, The",GMB,GDP per capita (current US$),2023,883.024111978927
+GE,Georgia,GEO,GDP per capita (current US$),2023,8283.66960652261
+DE,Germany,DEU,GDP per capita (current US$),2023,54776.7668235491
+GH,Ghana,GHA,GDP per capita (current US$),2023,2383.90410476221
+GI,Gibraltar,GIB,GDP per capita (current US$),2023,
+GR,Greece,GRC,GDP per capita (current US$),2023,23343.7103964562
+GL,Greenland,GRL,GDP per capita (current US$),2023,58498.9707973609
+GD,Grenada,GRD,GDP per capita (current US$),2023,11414.4781691181
+GU,Guam,GUM,GDP per capita (current US$),2023,
+GT,Guatemala,GTM,GDP per capita (current US$),2023,5754.42833909847
+GN,Guinea,GIN,GDP per capita (current US$),2023,1555.49375806861
+GW,Guinea-Bissau,GNB,GDP per capita (current US$),2023,964.431832665395
+GY,Guyana,GUY,GDP per capita (current US$),2023,20473.7002190617
+HT,Haiti,HTI,GDP per capita (current US$),2023,1681.84407667059
+HN,Honduras,HND,GDP per capita (current US$),2023,3227.45762509776
+HK,"Hong Kong SAR, China",HKG,GDP per capita (current US$),2023,50525.1119312663
+HU,Hungary,HUN,GDP per capita (current US$),2023,22208.6509820466
+IS,Iceland,ISL,GDP per capita (current US$),2023,82201.2908518078
+IN,India,IND,GDP per capita (current US$),2023,2434.44826340989
+ID,Indonesia,IDN,GDP per capita (current US$),2023,4876.2992959843
+IR,"Iran, Islamic Rep.",IRN,GDP per capita (current US$),2023,5049.29931642754
+IQ,Iraq,IRQ,GDP per capita (current US$),2023,5965.31835077761
+IE,Ireland,IRL,GDP per capita (current US$),2023,106818.917130804
+IM,Isle of Man,IMN,GDP per capita (current US$),2023,90015.2074234398
+IL,Israel,ISR,GDP per capita (current US$),2023,52126.4489280033
+IT,Italy,ITA,GDP per capita (current US$),2023,39279.699782164
+JM,Jamaica,JAM,GDP per capita (current US$),2023,7542.39855849054
+JP,Japan,JPN,GDP per capita (current US$),2023,35215.003535366
+JO,Jordan,JOR,GDP per capita (current US$),2023,4906.23543006639
+KZ,Kazakhstan,KAZ,GDP per capita (current US$),2023,12879.4275257974
+KE,Kenya,KEN,GDP per capita (current US$),2023,1942.58802756191
+KI,Kiribati,KIR,GDP per capita (current US$),2023,2200.68918614289
+KP,"Korea, Dem. People's Rep.",PRK,GDP per capita (current US$),2023,
+KR,"Korea, Rep.",KOR,GDP per capita (current US$),2023,35674.095995632
+XK,Kosovo,XKX,GDP per capita (current US$),2023,6220.33213919344
+KW,Kuwait,KWT,GDP per capita (current US$),2023,34091.9714813002
+KG,Kyrgyz Republic,KGZ,GDP per capita (current US$),2023,2138.22210211478
+LA,Lao PDR,LAO,GDP per capita (current US$),2023,2066.94979776957
+LV,Latvia,LVA,GDP per capita (current US$),2023,22710.2637544197
+LB,Lebanon,LBN,GDP per capita (current US$),2023,3477.72489842684
+LS,Lesotho,LSO,GDP per capita (current US$),2023,921.435141557056
+LR,Liberia,LBR,GDP per capita (current US$),2023,799.194470229642
+LY,Libya,LBY,GDP per capita (current US$),2023,6026.51518708812
+LI,Liechtenstein,LIE,GDP per capita (current US$),2023,206780.590353385
+LT,Lithuania,LTU,GDP per capita (current US$),2023,27983.3658256887
+LU,Luxembourg,LUX,GDP per capita (current US$),2023,133230.619178899
+MO,"Macao SAR, China",MAC,GDP per capita (current US$),2023,67216.3631112124
+MG,Madagascar,MDG,GDP per capita (current US$),2023,514.064076551927
+MW,Malawi,MWI,GDP per capita (current US$),2023,633.214767978695
+MY,Malaysia,MYS,GDP per capita (current US$),2023,11386.0395636528
+MV,Maldives,MDV,GDP per capita (current US$),2023,12587.6126038651
+ML,Mali,MLI,GDP per capita (current US$),2023,1042.44223444837
+MT,Malta,MLT,GDP per capita (current US$),2023,40932.5238774461
+MH,Marshall Islands,MHL,GDP per capita (current US$),2023,6799.39217554794
+MR,Mauritania,MRT,GDP per capita (current US$),2023,2127.9576285973
+MU,Mauritius,MUS,GDP per capita (current US$),2023,11269.9684462139
+MX,Mexico,MEX,GDP per capita (current US$),2023,13830.843848864
+FM,"Micronesia, Fed. Sts.",FSM,GDP per capita (current US$),2023,3933.01607031874
+MD,Moldova,MDA,GDP per capita (current US$),2023,6799.58594644576
+MC,Monaco,MCO,GDP per capita (current US$),2023,256799.911212051
+MN,Mongolia,MNG,GDP per capita (current US$),2023,5838.63108083902
+ME,Montenegro,MNE,GDP per capita (current US$),2023,12258.1600477339
+MA,Morocco,MAR,GDP per capita (current US$),2023,3813.72607421875
+MZ,Mozambique,MOZ,GDP per capita (current US$),2023,622.191133245967
+MM,Myanmar,MMR,GDP per capita (current US$),2023,1233.19666209269
+NA,Namibia,NAM,GDP per capita (current US$),2023,4225.99102418102
+NR,Naoero,NRU,GDP per capita (current US$),2023,13602.6372112893
+NP,Nepal,NPL,GDP per capita (current US$),2023,1382.38300895424
+NL,Netherlands,NLD,GDP per capita (current US$),2023,63515.6030780019
+NC,New Caledonia,NCL,GDP per capita (current US$),2023,33701.8923322781
+NZ,New Zealand,NZL,GDP per capita (current US$),2023,49302.341876493
+NI,Nicaragua,NIC,GDP per capita (current US$),2023,2609.44491147975
+NE,Niger,NER,GDP per capita (current US$),2023,647.930108509567
+NG,Nigeria,NGA,GDP per capita (current US$),2023,2138.76383718757
+MK,North Macedonia,MKD,GDP per capita (current US$),2023,8674.35846327485
+MP,Northern Mariana Islands,MNP,GDP per capita (current US$),2023,
+NO,Norway,NOR,GDP per capita (current US$),2023,90984.4087141111
+OM,Oman,OMN,GDP per capita (current US$),2023,21027.7384572657
+PK,Pakistan,PAK,GDP per capita (current US$),2023,1360.32417758419
+PW,Palau,PLW,GDP per capita (current US$),2023,15578.3497630733
+PA,Panama,PAN,GDP per capita (current US$),2023,18797.1933894611
+PG,Papua New Guinea,PNG,GDP per capita (current US$),2023,2966.06455045333
+PY,Paraguay,PRY,GDP per capita (current US$),2023,6303.26495017292
+PE,Peru,PER,GDP per capita (current US$),2023,7919.04634828547
+PH,Philippines,PHL,GDP per capita (current US$),2023,3804.08274131718
+PL,Poland,POL,GDP per capita (current US$),2023,22145.2660647429
+PT,Portugal,PRT,GDP per capita (current US$),2023,27634.6183139773
+PR,Puerto Rico (US),PRI,GDP per capita (current US$),2023,36980.7653928068
+QA,Qatar,QAT,GDP per capita (current US$),2023,80195.8746508549
+RO,Romania,ROU,GDP per capita (current US$),2023,18244.4186876321
+RU,Russian Federation,RUS,GDP per capita (current US$),2023,13986.9951171875
+RW,Rwanda,RWA,GDP per capita (current US$),2023,1061.05788154076
+WS,Samoa,WSM,GDP per capita (current US$),2023,4822.74084650019
+SM,San Marino,SMR,GDP per capita (current US$),2023,59871.3288101478
+ST,Sao Tome and Principe,STP,GDP per capita (current US$),2023,2990.6606143535
+SA,Saudi Arabia,SAU,GDP per capita (current US$),2023,36156.8562500172
+SN,Senegal,SEN,GDP per capita (current US$),2023,1698.03387300843
+RS,Serbia,SRB,GDP per capita (current US$),2023,12281.707946167
+SC,Seychelles,SYC,GDP per capita (current US$),2023,18130.5297135548
+SL,Sierra Leone,SLE,GDP per capita (current US$),2023,758.329137301888
+SG,Singapore,SGP,GDP per capita (current US$),2023,86382.5900499252
+SX,Sint Maarten (Dutch part),SXM,GDP per capita (current US$),2023,39451.822911732
+SK,Slovak Republic,SVK,GDP per capita (current US$),2023,24614.8734642794
+SI,Slovenia,SVN,GDP per capita (current US$),2023,32660.4753581346
+SB,Solomon Islands,SLB,GDP per capita (current US$),2023,1882.64394148042
+SO,"Somalia, Fed. Rep.",SOM,GDP per capita (current US$),2023,596.885985135589
+ZA,South Africa,ZAF,GDP per capita (current US$),2023,6034.27208964673
+SS,South Sudan,SSD,GDP per capita (current US$),2023,
+ES,Spain,ESP,GDP per capita (current US$),2023,33493.2225409111
+LK,Sri Lanka,LKA,GDP per capita (current US$),2023,3815.41531767474
+KN,St. Kitts and Nevis,KNA,GDP per capita (current US$),2023,22576.9248439166
+LC,St. Lucia,LCA,GDP per capita (current US$),2023,13616.6397593734
+MF,St. Martin (French part),MAF,GDP per capita (current US$),2023,
+VC,St. Vincent and the Grenadines,VCT,GDP per capita (current US$),2023,10582.3656725229
+SD,Sudan,SDN,GDP per capita (current US$),2023,797.283447265625
+SR,Suriname,SUR,GDP per capita (current US$),2023,5521.97602122638
+SE,Sweden,SWE,GDP per capita (current US$),2023,54950.2834725622
+CH,Switzerland,CHE,GDP per capita (current US$),2023,104449.75451772
+SY,Syrian Arab Republic,SYR,GDP per capita (current US$),2023,
+TJ,Tajikistan,TJK,GDP per capita (current US$),2023,1178.47990060249
+TZ,Tanzania,TZA,GDP per capita (current US$),2023,1224.00219726563
+TH,Thailand,THA,GDP per capita (current US$),2023,7210.54130832685
+TL,Timor-Leste,TLS,GDP per capita (current US$),2023,1502.4114958903
+TG,Togo,TGO,GDP per capita (current US$),2023,1182.32951436696
+TO,Tonga,TON,GDP per capita (current US$),2023,5651.59357939286
+TT,Trinidad and Tobago,TTO,GDP per capita (current US$),2023,18308.4536298575
+TN,Tunisia,TUN,GDP per capita (current US$),2023,3951.11683376921
+TR,Turkiye,TUR,GDP per capita (current US$),2023,13375.0947282864
+TM,Turkmenistan,TKM,GDP per capita (current US$),2023,5298.46421949276
+TC,Turks and Caicos Islands,TCA,GDP per capita (current US$),2023,35470.2151608295
+TV,Tuvalu,TUV,GDP per capita (current US$),2023,5143.8397437226
+UG,Uganda,UGA,GDP per capita (current US$),2023,1002.30913917142
+UA,Ukraine,UKR,GDP per capita (current US$),2023,5139.59814453125
+AE,United Arab Emirates,ARE,GDP per capita (current US$),2023,49850.6945082084
+GB,United Kingdom,GBR,GDP per capita (current US$),2023,49919.6896621586
+US,United States,USA,GDP per capita (current US$),2023,82586.7847707894
+UY,Uruguay,URY,GDP per capita (current US$),2023,23378.6399733516
+UZ,Uzbekistan,UZB,GDP per capita (current US$),2023,3015.97705069457
+VU,Vanuatu,VUT,GDP per capita (current US$),2023,3708.18942411253
+VE,"Venezuela, RB",VEN,GDP per capita (current US$),2023,3617.47038396528
+VN,Viet Nam,VNM,GDP per capita (current US$),2023,4322.82572261566
+VI,Virgin Islands (U.S.),VIR,GDP per capita (current US$),2023,
+PS,West Bank and Gaza,PSE,GDP per capita (current US$),2023,3607.41611858821
+YE,"Yemen, Rep.",YEM,GDP per capita (current US$),2023,
+ZM,Zambia,ZMB,GDP per capita (current US$),2023,1330.72780576709
+ZW,Zimbabwe,ZWE,GDP per capita (current US$),2023,2195.22502010174
